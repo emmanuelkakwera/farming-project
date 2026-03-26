@@ -1,0 +1,9 @@
+{
+  "name": "ULIMI Mmanja",
+  "description": "A comprehensive farming assistant for Malawi, featuring AI disease detection, crop/livestock management, and bilingual support (English/Chichewa).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
